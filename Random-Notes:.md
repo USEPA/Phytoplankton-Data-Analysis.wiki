@@ -9,3 +9,10 @@ For at least one analyte, results are sensored high and low.  For example, ">0.2
 ## Missing date or time
 
 When time or date is not available the the 24 digit sample ID is created using 9999 or 99999999.  This could created analysis problems.
+
+## Individual vs Total Biovolume
+In this file "Drew data/d/EFR phyto 8-23-2011 (2).xls" individual biovolume is extracted based on the assumption that one can calculate total biovolume.
+
+## Units
+Are both cells per liter and cells per mL used.  Verify.
+
