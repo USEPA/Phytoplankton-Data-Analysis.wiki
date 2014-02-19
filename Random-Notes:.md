@@ -1,7 +1,10 @@
 # Coding Protocol
 
 ## Use of ND
-Results are sometimes listed as ND with the U qualifier.  More commonly, the U qualifier is listed with result being  reported as < detection limit.  I propose listing a ND result as -999.  The user will have to be aware when this done.  Also - we are not checking to see if the reported value is infact the same as the detection limit.
+Results are sometimes listed as ND with the U qualifier.  More commonly, the U qualifier is listed with result being  reported as < detection limit.  I propose listing a ND result as -777.  The user will have to be aware when this done.  Also - we are not checking to see if the reported value is infact the same as the detection limit.
+## Dual Censored data
+
+For at least one analyte, results are sensored high and low.  For example, ">0.2, < 5.0".  For these type of results which so far have only appeared in water quality data, there are two additional fields results_num2 and qual2.  These contain the second qualifier as well as the second result.  Overwhelmingly, these fields are filled with NA.
 
 ## Missing date or time
 
