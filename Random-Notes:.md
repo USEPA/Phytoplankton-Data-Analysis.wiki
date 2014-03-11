@@ -12,8 +12,10 @@ When time or date is not available the the 24 digit sample ID is created using 9
 
 ## Individual vs Total Biovolume
 In this file "Drew data/d/EFR phyto 8-23-2011 (2).xls" individual biovolume is extracted based on the assumption that one can calculate total biovolume.
+Jake--It would be preferable to import "Total biovolume" into data frame.
 
 ## Units
 Are both cells per liter and cells per mL used.  Verify.
+Jake--yes, both units are used.  Hopefully they are indicated in the Excel files.
 
 ### depth reported as "comb" set to 999
