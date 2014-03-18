@@ -1,5 +1,3 @@
-# Coding Protocol
-
 ## Use of ND
 Results are sometimes listed as ND with the U qualifier.  More commonly, the U qualifier is listed with result being  reported as < detection limit.  I propose listing a ND result as -777.  The user will have to be aware when this done.  Also - we are not checking to see if the reported value is in fact the same as the detection limit.
 In instances where data are reported as ND with the U qualifier AND a detection limit (DL), could we report the result as 1/2 the DL rather than -777?  So far there are only 8 such cases.
@@ -21,3 +19,7 @@ Are both cells per liter and cells per mL used.  Verify.
 Jake--yes, both units are used.  Hopefully they are indicated in the Excel files.
 
 ### depth reported as "comb" set to 999
+
+### replicates
+
+After the algae data was compiled, it was checked for replicates.  Artificial id's were created by pasting ID and taxa ( to form id1) as well as ID, tax, cell density and biovolume (to form id3).   The latter id (id3) should identify unique records.  When the four-component ID returned more than one record, only one was retained in the final database.  When after these records were removed records were counted by id3.  When there were more than one record per id, they were checked.  When records came from the same sheet, they were labeled as replicates ("R").  There were several hundred which came from multiple files.  These were labeled with a "Q".  Technically, they have different cell densities and biovolumes, so they might be replicates. However; many of the values were similar - making me suspect that the different values might just be due to roundoff errors propagated by copying formulas in spreadsheets.  These might be further investigated.  
