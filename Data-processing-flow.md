@@ -5,6 +5,13 @@ fileSummary.R essentially does an inventory of all the excel ( xls or xlsx suffi
 
 The file helpfunctions.R contains several useful function.  The one worth noting is chunck_check which runs a series of checks on the data formatting before appending the recently processed data.   Additional tests can be added to this function as new types of errors occur.
  
+Things to note about masterScript.R
+* The field processed on the object OUT begins set to FALSE.  As files are processed or addressed, this is changed to TRUE.
+* At the beginning of each subsequent script, unprocessed scripts are subset for further processing.  Because of this, it is highly recommended that these scripts referenced in masterScript be run in order.  Different sequences might work, but they haven't been checked.
+* The field script - contains the script used to process each batch.  This helps in trouble shooting.  The field script may also contain a comment when a file or a batch of field are deliberately not processed.  For example, there are a few financial files contained in the directories.  In other cases, sheets contain redundant information.
 
+
+
+The field script may also contain a c
 
 The full algae files have been getting too large to commit to the repo, so we have been exchanging them by ftp.
