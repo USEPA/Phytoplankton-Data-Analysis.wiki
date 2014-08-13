@@ -11,7 +11,7 @@ Things to note about masterScript.R
 * The field script - contains the script used to process each batch.  This helps in trouble shooting.  The field script may also contain a comment when a file or a batch of field are deliberately not processed.  For example, there are a few financial files contained in the directories.  In other cases, sheets contain redundant information.
 
 
+At the end of each referenced script, algae or water quality data frames are appended to existing  csv files by using the argument write.table and append = TRUE.
 
-The field script may also contain a c
 
 The full algae files have been getting too large to commit to the repo, so we have been exchanging them by ftp.
